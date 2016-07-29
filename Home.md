@@ -71,13 +71,13 @@ Lists the newest n torrents, n defaults to 5 if no argument is provided.
 Takes one or more torrent's IDs to list more info about them.
 
 - `stop` or `sp`
-Takes one or more torrent's IDs to stop them.
+Takes one or more torrent's IDs to stop them. or _all_ to stop all torrents.
 
 - `start` or `st`
-Takes one or more torrent's IDs to start them.
+Takes one or more torrent's IDs to start them. or _all_ to start all torrents.
 
 - `check` or `ck`
-Takes one or more torrent's IDs to verify them.
+Takes one or more torrent's IDs to verify them. or _all_ to verify all torrents.
 
 - `del`
 Takes one or more torrent's IDs to delete them.
