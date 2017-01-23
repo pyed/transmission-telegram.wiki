@@ -16,7 +16,7 @@ if your Transmission is running on `http://localhost:9091/transmission/rpc` with
 
 Possible flags:
 - `-token=` Bot token `REQUIRED`.
-- `-master=` Your Telegram username, so the bot will answer only to you `REQUIRED`.
+- `-master=` Your Telegram username, so the bot will answer only to you, you can specify more than one master `REQUIRED`.
 - `-url=` Set to transmission's RPC url, it has to be the full url, starts with `http` and ends with `/rpc`.
 - `-username=` Transmission's RPC username.
 - `-password=` Transmission's RPC password.
