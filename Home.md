@@ -21,7 +21,8 @@ Possible flags:
 - `-username=` Transmission's RPC username.
 - `-password=` Transmission's RPC password.
 - `-logfile=` Write logs to a file instead of STDOUT.
-- `-transmission-logfile` Point it to Transmission's log file to monitor torrents completion to notify upon them, Start `transmission-daemon` with the `--logfile` to get a log file.
+- `-transmission-logfile=` Point it to Transmission's log file to monitor torrents completion to notify upon them, Start `transmission-daemon` with the `--logfile` to get a log file.
+-`-no-live` A flag to turn off keeping the info live by updating some of the sent messages for a period of time, Helps if you're reaching some requesting limits.
 
 ## Commands
 These are the commands that will be available for you through the bot
