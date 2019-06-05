@@ -101,3 +101,6 @@ Shows this a help message.
 
 - `version`
 Shows version numbers.
+
+# Notifications
+To get a notification upon a torrent completion all you have to do is run your `transmission-daemon` with the `--logfile` flag to have a log file, and run `transmission-telegram` with the `-transmission-logfile` flag and point that to the transmission log file, upon the completion of any torrent it should send you a message.
