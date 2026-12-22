@@ -2,4 +2,4 @@
 - [Configuration](Configuration)
 - [Command Reference](Commands)
 - [Docker & Compose](Docker-Setup)
-- [Completion Notifications](Notifications)
+- [Notifications](Notifications)
